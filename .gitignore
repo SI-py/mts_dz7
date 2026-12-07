@@ -1,0 +1,7 @@
+models/
+tools/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+results_*/
+*.zip

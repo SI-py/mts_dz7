@@ -1,0 +1,28 @@
+{
+  "started_at": "2026-12-07T11:41:02.420393+03:00",
+  "python": "3.14.2",
+  "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "hardware": "Model Name: MacBook Pro\nModel Identifier: Mac17,2\nChip: Apple M5\nTotal Number of Cores: 10 (4 Super and 6 Efficiency)\nMemory: 16 GB\nTotal Number of Cores: 10\nMetal Support: Metal 4",
+  "engine": "version: 1.1.1-dev (build 13030, commit a0292428f)\nbuilt with AppleClang 21.0.0.21000101 for Darwin arm64",
+  "packages": {
+    "openai": "3.65.0",
+    "psutil": "7.2.2",
+    "jupyterlab": "4.6.7"
+  },
+  "model": "Qwen3.5-0.8B",
+  "model_repo": "unsloth/Qwen3.5-0.8B-GGUF",
+  "model_revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+  "files": {
+    "Qwen3.5-0.8B-Q4_K_M.gguf": 532517120,
+    "Qwen3.5-0.8B-Q8_0.gguf": 811843840
+  },
+  "generation": {
+    "temperature": 0.0,
+    "seed": 42,
+    "ctx": 4096,
+    "timeout_s": 600
+  },
+  "repeats": 3,
+  "thinking": false,
+  "finished_at": "2026-12-07T11:43:55.978541+03:00"
+}
